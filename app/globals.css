@@ -25,3 +25,21 @@ body {
     font-weight: 400;
   }
 }
+
+.orbit {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border: 1px dashed #98400f;
+  border-radius: 50%;
+}
+
+.airplane {
+  position: absolute;
+  width: 150px;
+  height: 24px;
+  top: 0;
+  left: 50%;
+  color: #98400f;
+  transform: translate(-50%, -50%) rotate(90deg)
+}

@@ -32,6 +32,7 @@ body {
   height: 150px;
   border: 1px dashed #98400f;
   border-radius: 50%;
+  animation: orbit 2.8s ease-in-out infinite;
 }
 
 .airplane {
@@ -41,5 +42,14 @@ body {
   top: 0;
   left: 50%;
   color: #98400f;
-  transform: translate(-50%, -50%) rotate(90deg)
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+@keyframes orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
 }

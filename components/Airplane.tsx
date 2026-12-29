@@ -4,7 +4,7 @@ return (
         <svg
         className="airplane"
         viewBox="0 0 24 24"
-        fill="currentColor"
+        stroke="currentColor"
         aria-hidden="true"
         >
         <path d="M21 16v-2l-8-5V3.5a1.5 1.5
